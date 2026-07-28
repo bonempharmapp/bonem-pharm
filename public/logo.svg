@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" fill="none">
+  <!-- Monogram Symbol -->
+  <g transform="translate(80, 10)">
+    <path d="M 65 30 C 50 10, 100 0, 100 25 C 100 45, 75 50, 75 65 L 75 105 C 75 105, 125 105, 125 70 C 125 42, 100 42, 100 42" stroke="#00A651" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 50 65 L 100 65 C 100 82, 88 90, 75 90 C 62 90, 50 82, 50 65 Z" fill="#00A651"/>
+    <path d="M 75 90 L 75 125 M 50 125 L 125 125" stroke="#00A651" stroke-width="15" stroke-linecap="round"/>
+  </g>
+  
+  <!-- BONEM Text -->
+  <text x="160" y="200" text-anchor="middle" fill="#00A651" font-family="'Montserrat', 'Inter', system-ui, sans-serif" font-weight="900" font-size="42" letter-spacing="3">BONEM</text>
+  
+  <!-- PHARM Text -->
+  <text x="160" y="240" text-anchor="middle" fill="#00A651" font-family="'Montserrat', 'Inter', system-ui, sans-serif" font-weight="700" font-size="22" letter-spacing="6">PHARM</text>
+</svg>

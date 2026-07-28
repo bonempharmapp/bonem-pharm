@@ -1,0 +1,6 @@
+{
+  "name": "Bonem Pharm",
+  "description": "Official Bonem Pharm Telegram Mini App - Pharmacy, Online Consultations, Medicines & Prescription Management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

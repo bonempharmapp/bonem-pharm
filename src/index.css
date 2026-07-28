@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pharm-50: #f0fdf4;
+  --color-pharm-100: #dcfce7;
+  --color-pharm-200: #bbf7d0;
+  --color-pharm-300: #86efac;
+  --color-pharm-400: #4ade80;
+  --color-pharm-500: #00a651;
+  --color-pharm-600: #008c44;
+  --color-pharm-700: #006e35;
+  --color-pharm-800: #00572b;
+  --color-pharm-900: #004723;
+  --color-pharm-950: #002712;
+
+  --color-brand-primary: #00a651;
+  --color-brand-dark: #004723;
+  --color-brand-light: #e8f8ef;
+  --color-brand-hover: #008c44;
+  
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  :root {
+    --tg-viewport-height: 100vh;
+    --tg-viewport-stable-height: 100vh;
+  }
+
+  body {
+    background-color: #f8faf9;
+    color: #0f172a;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+}
+
+/* Telegram Mini App Safe Areas */
+.safe-top {
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+/* Custom Hide Scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glassmorphic backdrop */
+.glass-header {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Pulse Glow Animation */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.88; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2.5s ease-in-out infinite;
+}
